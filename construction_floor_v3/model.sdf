@@ -1,0 +1,46 @@
+<?xml version='1.0'?>
+<sdf version='1.7'>
+  <model name='construction_floor_v3'>
+    <pose>6.385 -1.3125 0 0 -0 0</pose>
+    <link name='Wall_0'>
+      <collision name='Wall_0_Collision'>
+        <geometry>
+          <box>
+            <size>20 0.15 12</size>
+          </box>
+        </geometry>
+        <pose>0 0 6 0 -0 0</pose>
+      </collision>
+      <visual name='Wall_0_Visual'>
+        <pose>0 0 6 0 -0 0</pose>
+        <geometry>
+          <box>
+            <size>20 0.15 12</size>
+          </box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://construction_floor_v3/materials/scripts</uri>
+            <uri>model://construction_floor_v3/materials/textures</uri>
+            <name>ConstructionFloorV3/FloorPattern</name>
+          </script>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <specular>0.1 0.1 0.1 1</specular>
+          <pbr>
+            <metal>
+              <albedo_map>model://construction_floor_v3/materials/textures/floor_texture.png</albedo_map>
+              <roughness>0.8</roughness>
+              <metalness>0.0</metalness>
+            </metal>
+          </pbr>
+        </material>
+        <meta>
+          <layer>0</layer>
+        </meta>
+      </visual>
+      <pose>0 -1.2375 0 0 -0 0</pose>
+    </link>
+    <static>1</static>
+  </model>
+</sdf>

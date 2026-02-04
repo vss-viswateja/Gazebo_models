@@ -1,0 +1,7 @@
+# Ignore VS Code temporary files
+.vscode/
+
+# Ignore build artifacts
+build/
+install/
+log/

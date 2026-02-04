@@ -1,0 +1,14 @@
+material ConstructionFloorV3/FloorPattern
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture floor_texture.png
+        filtering none
+      }
+    }
+  }
+}

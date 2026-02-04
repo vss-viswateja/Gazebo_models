@@ -1,0 +1,14 @@
+material CustomWall/SandPattern
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture wall_texture.png
+        filtering none
+      }
+    }
+  }
+}
